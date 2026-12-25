@@ -11,7 +11,7 @@
   <main>
     <p class="crumb"><a href="./">TorrStream Lite</a></p>
     <h1>Privacy Policy</h1>
-    <p class="muted">Effective November 11, 2026</p>
+    <p class="muted">Effective December 25, 2026</p>
 
     <p class="lead">
       TorrStream Lite is a torrent streaming app that runs entirely on your computer, or on your router
@@ -32,10 +32,16 @@
     <h2>What it keeps</h2>
     <ul>
       <li>The video stays in memory (RAM) only, and is released when you stop the torrent or quit the app.
-        Nothing you watch is written to disk, and there's no history or library.</li>
+        Nothing you watch is written to disk, and there's no viewing history or library.</li>
       <li>Watched positions from Lampa are kept in memory until the torrent is stopped.</li>
-      <li>When nothing has played for five minutes, or Lampa drops the torrent, the app keeps only its
-        link in memory, so Lampa can play it again. Stop, another torrent or quitting forgets it.</li>
+      <li>After five minutes with no player reading, the app releases the video cache. To resume
+        playback it keeps the last torrent's link and up to 2 MiB of torrent metadata in RAM.
+        This can include file names and tracker addresses. When Lampa drops the torrent, the app
+        releases the metadata and keeps the link. Stop, removing the torrent, loading another or quitting clears it.</li>
+      <li>Up to 32 recent playback events and their times stay in RAM, including after an idle
+        release or a drop by Lampa. They describe waits, connections and recovery without file names, links, torrent
+        hashes or peer addresses. The control page can show them under Download. Stopping,
+        removing or replacing the torrent, or quitting the app, clears them.</li>
       <li>The Mac app saves its own settings on your Mac: whether other devices are allowed, the port,
         the cache size, the appearance, and the window's size and position.</li>
       <li>On a Keenetic router, the server saves nothing. Its start script hands what it prints to the router's
